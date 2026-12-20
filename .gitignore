@@ -1,0 +1,36 @@
+# Local graphs and SQLite temporary files
+/random_graph/
+graph.db
+!/example_graph/graph.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Tree exports from the CLI and browser
+minimum_tree.json
+constrained_mst.json
+spanning_trees.jsonl
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
